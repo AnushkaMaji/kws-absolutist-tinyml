@@ -1,0 +1,6 @@
+This repository includes and modifies source files from the TensorFlow Lite Micro
+"micro_speech" example (Copyright The TensorFlow Authors), as distributed in the
+Harvard_TinyMLx Arduino library. Those files are licensed under the Apache License,
+Version 2.0: http://www.apache.org/licenses/LICENSE-2.0
+Files with the original TensorFlow copyright header are unmodified unless marked
+with "// KWS:" comments; files without that header were written for this project.

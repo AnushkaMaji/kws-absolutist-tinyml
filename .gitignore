@@ -1,0 +1,12 @@
+# Audio data (not redistributed; see README)
+*.wav
+*.ogg
+*.zip
+data/
+# Generated
+detections_*.csv
+realtime_test_*.csv
+*.tflite
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
